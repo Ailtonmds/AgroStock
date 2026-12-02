@@ -1,4 +1,5 @@
-conexao.php
+
 node_modules/
 test-results/
 playwright-report/
+backend/config/conexao.php
