@@ -1,19 +1,2 @@
-# Dependências
-node_modules/
-vendor/
-
-# Testes (Playwright)
-test-results/
-playwright-report/
-blob-report/
-playwright/.cache/
-
-# Configurações sensíveis
-backend/config/conexao.php
-.env
-
-# Sistema e editores
-.DS_Store
-Thumbs.db
-.vscode/
-.idea/
+# Configuração de conexão com o banco de dados
+/backend/config/conexao.php
